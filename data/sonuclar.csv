@@ -1,0 +1,2 @@
+kosu,tarih,mesafe_m,N_beklenen,N_alinan,kayip_yuzde,sync_sayisi,kayma_ppm,gecikme_medyan_ms,gecikme_p95_ms,gecikme_min_ms,gecikme_max_ms,gercek_asim,N_yanlis,N_kacirilan,not
+deneme1,2026-12-08,yakin (3-5 parmak; olculmedi),3297,3280,0.52,329,-2.1,52.7,58.8,15.5,59.8,3,0,0,On deneme; 1 m kosulu degil. Kayit senaryo bitiminden ~2.5 dk sonra durduruldu (senaryo basa sardi).
